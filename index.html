@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CPA 随身学</title>
+  <meta name="description" content="CPA 零基础随身学：会计入门课程、思维导图、36 周备考计划、章节卷/周测/月考/期末试卷、知识清单与错题本。">
+  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="CPA随身学">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div class="phone">
+      <div class="statusbar" aria-hidden="true">
+        <span id="status-time">9:41</span>
+        <span class="status-right">
+          <svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4.5" y="6" width="3" height="6" rx="1"/><rect x="9" y="3" width="3" height="9" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M1.5 4.2a9.2 9.2 0 0 1 13 0"/><path d="M4 6.8a5.6 5.6 0 0 1 8 0"/><path d="M6.5 9.2a2.3 2.3 0 0 1 3 0"/><circle cx="8" cy="11" r="0.8" fill="currentColor" stroke="none"/></svg>
+          <svg width="26" height="12" viewBox="0 0 26 12" fill="none"><rect x="0.7" y="0.7" width="22" height="10.6" rx="3" stroke="currentColor" stroke-opacity=".45"/><rect x="2.3" y="2.3" width="18.8" height="7.4" rx="1.8" fill="currentColor"/><path d="M24.5 4.2v3.6" stroke="currentColor" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+      <main id="view" class="view" aria-live="polite"></main>
+      <nav id="tabbar" class="tabbar" aria-label="主导航"></nav>
+      <div id="sheet-root"></div>
+    </div>
+  </div>
+  <noscript><p style="padding:24px">请开启 JavaScript 后使用 CPA 随身学。</p></noscript>
+  <script src="data.js"></script>
+  <script src="years.js"></script>
+  <script src="course.js"></script>
+  <script src="maps.js"></script>
+  <script src="methods.js"></script>
+  <script src="exams.js"></script>
+  <script src="answers.js"></script>
+  <script src="videos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

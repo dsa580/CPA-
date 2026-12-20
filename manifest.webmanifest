@@ -1,0 +1,32 @@
+{
+  "name": "CPA 随身学",
+  "short_name": "CPA随身学",
+  "description": "CPA 零基础随身学：会计入门课程、思维导图、36 周备考计划、章节卷/周测/月考/期末试卷、知识清单与错题本。",
+  "lang": "zh-CN",
+  "start_url": "./index.html#/today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F2F7",
+  "theme_color": "#F2F2F7",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
